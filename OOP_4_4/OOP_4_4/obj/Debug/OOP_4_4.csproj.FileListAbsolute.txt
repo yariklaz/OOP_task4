@@ -1,0 +1,9 @@
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\bin\Debug\OOP_4_4.exe.config
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\bin\Debug\OOP_4_4.exe
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\bin\Debug\OOP_4_4.pdb
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\obj\Debug\OOP_4_4.csproj.AssemblyReference.cache
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\obj\Debug\OOP_4_4.Properties.Resources.resources
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\obj\Debug\OOP_4_4.csproj.GenerateResource.cache
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\obj\Debug\OOP_4_4.csproj.CoreCompileInputs.cache
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\obj\Debug\OOP_4_4.exe
+C:\Users\lazyr\source\repos\OOP_4_4\OOP_4_4\obj\Debug\OOP_4_4.pdb
