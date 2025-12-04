@@ -1,0 +1,14 @@
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\bin\Debug\net8.0\OOP_4_3.exe
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\bin\Debug\net8.0\OOP_4_3.deps.json
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\bin\Debug\net8.0\OOP_4_3.runtimeconfig.json
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\bin\Debug\net8.0\OOP_4_3.dll
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\bin\Debug\net8.0\OOP_4_3.pdb
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.AssemblyInfoInputs.cache
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.AssemblyInfo.cs
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.csproj.CoreCompileInputs.cache
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.dll
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\refint\OOP_4_3.dll
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.pdb
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\OOP_4_3.genruntimeconfig.cache
+C:\Users\lazyr\source\repos\OOP_4_3\OOP_4_3\obj\Debug\net8.0\ref\OOP_4_3.dll
